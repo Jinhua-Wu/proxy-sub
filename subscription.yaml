@@ -1,0 +1,18 @@
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+  - name: "UR-洛杉矶-加州家宽"
+    type: http
+    server: 06h5bs7mnbl7066t1k9979va7cjjcijafhgjhp6var6rjmemgke2a887ko.by-us-fmt-5-edge-0.bringyour.com
+    port: 7149
+    tls: true
+    skip-cert-verify: true
+proxy-groups:
+  - name: "加州家宽"
+    type: select
+    proxies:
+      - "UR-洛杉矶-加州家宽"
+rules:
+  - MATCH,加州家宽
